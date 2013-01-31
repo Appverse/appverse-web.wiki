@@ -1,0 +1,5 @@
+No. 
+
+Appverse Web is an open source development platform and so our aim is to keep it as flexible and open as possible. You are free to develop anything that follows JPA specifications and the JPA provider of your choice. The only thing you have to take into account is that your integration models have to extend from a specific class (AbstractIntegrationBean or AbstractIntegrationAuditedBean - this is discussed in detail in other pages of this wiki). This is just an architectural decision in order to fulfill the layer isolation principle – nothing to do with JPA.
+
+The development platform includes a top hierarchy JPA object that you can override in your implementation and provides basic fields that are often required in a database's model. However, you are not obliged to copy and extend this class in your project or use it as it is. You could create your own JPA hierarchy.
