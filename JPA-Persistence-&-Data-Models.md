@@ -16,6 +16,8 @@ Another example would be the typical audit information that you might want to ad
 
 * <b>AbstractIntegrationAuditedBean.java</b> - This is a support abstract bean that you can extend if you want a convenient ‘audited’ bean included the fields: created (Date), createdBy (String), updated (Date), updatedBy (String), status (String) and version (long) that you can use for all sort of integration systems data model. Notice that does not contain any JPA annotation. The use of this class of the hierarchy it is optional and serves as a guide for your own integration bean implementation.
 
+![Super classes](http://appverse.github.com/appverse-web/images/JPA001.png)
+
 ### How do I create my JPA data model?
 
 In order to create your JPA data model you have two options; 1) Create your own JPA hierarchy, or, 2) use the provided an Appverse Web “template” class.
@@ -36,7 +38,7 @@ The reason why this is necessary is because this class is annotated with @Mapped
 
 Taking this into account, your hierarchy will look like in this example:
 
-DIAGRAM TO BE PROVIDED SOON :-)
+![How it should look!](http://appverse.github.com/appverse-web/images/JPA002.png)
 
 UserDTO is a JPA DTO bean that extends AbstractIntegrationAuditedJPABean in your project.
 As AbstractIntegrationAuditedJPABean is now in your project, you are able to modify it following the JPA specifications.
