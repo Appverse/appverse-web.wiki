@@ -92,9 +92,6 @@ architectural solutions based on well-known an proven open-source frameworks
 and third-party libraries both for server-sides and front-ends based on Java
 technologies.</span></p>
 
-<p class=MsoNormal><span lang=EN-US style='font-size:11.5pt;line-height:115%;
-font-family:"Helvetica","sans-serif";color:#666666;background:#FAFAFA'>&nbsp;</span></p>
-
 <h3><a name="_Toc347228646"><span lang=EN-US style='background:#FAFAFA'>Multi-Frontend
 Capable</span></a></h3>
 
