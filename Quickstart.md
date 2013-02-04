@@ -5,19 +5,26 @@ Appverse Web is build using a multitier architecture pattern, either using a thr
 
 > N-tier application architecture provides a model by which developers can create flexible and reusable applications. By segregating an application into tiers, developers acquire the option of modifying or adding a specific tier, instead of reworking the entire application. 
 
+##Three Tier Architecture
+
 > Three-tier architectures typically comprise a Presentation Tier, a Middle Tier and a Integration Tier. 
 
 ![alt text](http://appverse.github.com/appverse-web/images/Physical View.png "Physical View")
  
-* Presentation Tier could be deployed in a web browser , a smartphone or tablet device or in a application server that consumes the application data, or even in a combination of these.
+* Presentation Tier could be a web pages or a RIA application deployed in a web browser, a mobile application in a smartphone or tablet device or in another enterprise application deployed in some other application server or even in a combination of these.
 
-* Middle Tier is deployed in a application server that often is behind a web server in a intranet protected by a firewall.
+* Middle Tier is an enterprise application deployed in a application server that often is behind a web server in a intranet protected by a firewall.
+Integration Tier could be a database deployed at a database management system or in a another application deployed at some other application server, probably behind a firewall.
+
+##N-Tier Architecture
+In a more complex N-Tier architecture more tiers could be placed before the Presentation Tier and behind the Integration Tier, especially if these Tiers are Enterprise Applications.
+
 
 * Integration tier could be deployed at a Database Management System or in a another application server probably behind a firewall.
 
 ##Tiers, Concerns and Flavours
 
-Every tier is responsible of certain concerns or responsabilities. The way as the tier resolve it's concerns is the flavour of the tier, Presentation and Integration Tiers could have many flavours, Business Tier could have only a flavour so can be counsidered unflavoured.
+Every tier is responsible of a set of concerns or responsibilities. The way as the tier resolve its concerns is the flavour of the tier, Presentation and Integration Tiers could have several flavours, Business Tier its unflavoured by itself but have adapters to Presentation and Integration Tiers flavours.
 
 ###Separation of Concerns
 
@@ -26,17 +33,18 @@ Every tier is responsible of certain concerns or responsabilities. The way as th
 
 ![alt text](http://appverse.github.com/appverse-web/images/Conceptual View.png "Conceptual View")
  
-* Presentation tier is responsible of presentation logic, that is render the data provided by the middle tier into presentation specifics and react to the user interaction that might need calling to middle tier to feed more data
+* Presentation Tier is responsible of presentation logic, that is render the data provided by the middle tier into presentation flavour specifics and react to the user interaction that might need calling to middle tier to feed more data. The flavours of the Presentation are mainly related to the kind of device where this tier are deployed and to the technology use to render the presentation of the data.
 
-* Middle tier is responsible for business logic, authentication, authorization and security. Receives calls from the presentation tier and delegates into the integration tier to retrieve and save data, transforms these data following the application business rules and performs some services as authentication, authorization and security
+* Middle Tier is responsible for business logic, authentication, authorization and security. Receives calls from the Presentation Tier and delegates into the Integration Tier to retrieve and save data, transform these data following the application business rules and performs some services as authentication, authorization and security. Decuples the different flavours of the Presentation and Integration Tiers.
 
-* Integration tier is responsible for data storage and data retrieval specifics.
+* Integration Tier is responsible for data storage and data retrieval concerns. As happens with Presentation Tier it could be flavoured. The flavours of the Integration Tier are related with the way of the information is saved and retrieved and the type of the systems that are in charge of these operations.
 
 
 ##Layers and Technologies
 
-In order to provide its responsibilities, Middle Tier is layered and some technologies are used.
-Middle Tier use three layers, Presentation Layer, Business layer and Integration layer.
+In order to fullfit its concers, middle tier is layered and some technologies are used.
+Middle Tier use three layers, Presentation Layer, Business Layer and Integration Layer.
+
 ###Tiers and Layers
 
 > Logical layers are merely a way of organizing your code. Typical layers include Presentation, Business and Integration. When we’re talking about layers, we’re only talking about logical organization of code. In no way is it implied that these layers might run on different computers or in different processes on a single computer or even in a single process on a single computer. All we are doing is discussing a way of organizing a code into a set of layers defined by specific function.
@@ -52,7 +60,7 @@ Presentation Layer is responsible of isolate the Business Layer and the rest of 
 If the flavour of Presentation Tier is changed or a new flavour is added to it only the Presentation Layer of the Middle Tier is affected.
 
 #####Presentation Layer Current Flavours
-Middle Tier can use multiple types or flavours of Presentation Layer, or even a set of them, depending of the Presentation Tier flavours.
+Middle Tier can use any the flavours of of Presentation Layer, or even a set of them in response of the Presentation Tier flavours.
 
 ######GWT
 If the Middle Tier will be exposed to a Web Browser at Presentation Tier, a GWT Flavored Presentation Layer is recommended. 
@@ -64,7 +72,7 @@ If the Middle Tier will be exposed to another Enterprise Application at Presenta
 If the Middle Tier will be exposed to a Smartphone or Tablet Application at Presentation Tier, a JSON Flavored Presentation Layer is recommended. 
 
 ####Business Layer
-Business Layer is responsible of business logic, uses the Integration Layer to retrieve and save data from and to each of the Integration Tier flavours and it’s used by the Presentation Layer to feed data to every Presentation Tier flavours.
+Business Layer is responsible of business logic. Uses the Integration Layer to retrieve and save data from and to each of the Integration Tier flavours and it’s used by the Presentation Layer to feed data to every Presentation Tier flavours.
 
 The main concept of the Business Layer is that it’s agnostic of the flavours of the Integration Tier that use through the Integration Layer and it’s also agnostic at the same way of the flavours of the Presentation Tier that use the Business Layer through the Presentation Layer. That is, contains no details of the technologies used to connect Middle Tier with Presentation neither Integration Tier. 
 
@@ -77,7 +85,7 @@ Integration Layer is responsible of isolate the Business Layer and the rest of t
 If the flavour of Integration Tier is changed or a new flavour is added to it only the Integration Layer of the Middle Tier is affected.
 
 #####Integration Layer Current Flavours
-Middle Tier can use multiple flavours of Integration Layer, or even a set of them, depending of the Integration Tier flavours.
+Middle Tier can any the flavours of of Integration Layer, or even a set of them in response of the Integration Tier flavours.
 
 ######JPA
 If the Middle Tier will use a Relational Database Management System at Integration Tier, a JPA Flavored Integration Layer is recommended. 
