@@ -5,9 +5,10 @@ Appverse Web is build using a multitier architecture pattern, either using a thr
 
 > N-tier application architecture provides a model by which developers can create flexible and reusable applications. By segregating an application into tiers, developers acquire the option of modifying or adding a specific tier, instead of reworking the entire application. 
 
+> Three-tier architectures typically comprise a Presentation Tier, a Middle Tier and a Integration Tier. 
+
 ##Three Tier Architecture
 
-> Three-tier architectures typically comprise a Presentation Tier, a Middle Tier and a Integration Tier. 
 
 ![alt text](http://appverse.github.com/appverse-web/images/Physical View.png "Physical View")
  
