@@ -64,6 +64,12 @@ If the Middle Tier will be exposed to another Enterprise Application at Presenta
 If the Middle Tier will be exposed to a Smartphone or Tablet Application at Presentation Tier, a JSON Flavored Presentation Layer is recommended. 
 
 ####Business Layer
+Business Layer is responsible of business logic, uses the Integration Layer to retrieve and save data from and to each of the Integration Tier flavours and it’s used by the Presentation Layer to feed data to every Presentation Tier flavours.
+
+The main concept of the Business Layer is that it’s agnostic of the flavours of the Integration Tier that use through the Integration Layer and it’s also agnostic at the same way of the flavours of the Presentation Tier that use the Business Layer through the Presentation Layer. That is, contains no details of the technologies used to connect Middle Tier with Presentation neither Integration Tier. 
+
+This kind of decupling allows add  easily new Presentation and Integration Layer flavours to connect to new Presentation and Integration Tiers flavours. That is the kind of flexibility needed to build multichannel applications or ensure that a technological migration will be viable and cost save.
+
 
 ####Integration Layer
 Integration Layer is responsible of isolate the Business Layer and the rest of the Middle Tier of the specifics of the connection between the Middle Tier and the Integration Tier.
