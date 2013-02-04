@@ -1,4 +1,4 @@
-##Physical View
+##Deployment and Tiers
 Appverse Web is build using a multitier architecture pattern, either using a three tier architecture or being part of a more complex n-tier architecture.
 
 ###Multitier Architecture 
@@ -15,7 +15,7 @@ Appverse Web is build using a multitier architecture pattern, either using a thr
 
 * Integration tier could be deployed at a Database Management System or in a another application server probably behind a firewall.
 
-##Conceptual View
+##Tiers and Concerns
 
 Every tier is responsible of certain concerns
 
@@ -33,7 +33,7 @@ Every tier is responsible of certain concerns
 * Integration tier is responsible for data storage and data retrieval specifics.
 
 
-##Technological View
+##Concerns, Layers and Technologies
 
 In order to provide its responsibilities, middle tier is layered and some technologies are used.
 Middle tier use three layers, presentation layer, business layer and integration layer
