@@ -1,4 +1,4 @@
-##Deployment and Tiers
+##Tiers and Deployment
 Appverse Web is build using a multitier architecture pattern, either using a three tier architecture or being part of a more complex n-tier architecture.
 
 ###Multitier Architecture 
