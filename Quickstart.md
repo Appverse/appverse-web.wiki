@@ -7,7 +7,7 @@ Appverse Web is build using a multitier architecture pattern, either using a thr
 
 > Three-tier architectures typically comprise a Presentation Tier, a Middle Tier and a Integration Tier. 
 
-##Three Tier Architecture
+###Three Tier Architecture
 
 
 ![alt text](http://appverse.github.com/appverse-web/images/Physical View.png "Physical View")
@@ -17,7 +17,7 @@ Appverse Web is build using a multitier architecture pattern, either using a thr
 * Middle Tier is an enterprise application deployed in a application server that often is behind a web server in a intranet protected by a firewall.
 Integration Tier could be a database deployed at a database management system or in a another application deployed at some other application server, probably behind a firewall.
 
-##N-Tier Architecture
+###N-Tier Architecture
 In a more complex N-Tier architecture more tiers could be placed before the Presentation Tier and behind the Integration Tier, especially if these Tiers are Enterprise Applications.
 
 
