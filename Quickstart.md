@@ -35,10 +35,8 @@ Every tier is responsible of certain concerns
 
 ##Concerns, Layers and Technologies
 
-In order to provide its responsibilities, middle tier is layered and some technologies are used.
-Middle tier use three layers, presentation layer, business layer and integration layer
-Tiers and Layers 
-
+In order to provide its responsibilities, Middle Tier is layered and some technologies are used.
+Middle Tier use three layers, Presentation Layer, Business layer and Integration layer.
 ###Tiers and Layers
 
 > Logical layers are merely a way of organizing your code. Typical layers include Presentation, Business and Integration. When we’re talking about layers, we’re only talking about logical organization of code. In no way is it implied that these layers might run on different computers or in different processes on a single computer or even in a single process on a single computer. All we are doing is discussing a way of organizing a code into a set of layers defined by specific function.
