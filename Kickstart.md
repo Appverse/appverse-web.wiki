@@ -15,3 +15,19 @@ Appverse Web is build using a multitier architecture pattern, either using a thr
 
 * Integration tier could be deployed at a Database Management System or in a another application server probably behind a firewall.
 
+##Conceptual View
+
+Every tier is responsible of certain concerns
+
+###Separation of Concerns
+
+> Separation of concerns (SoC) is a design principle for separating a computer program into distinct sections, such that each section addresses a separate concern. A concern is a set of information that affects the code of a computer program. A program that embodies SoC well is called a modular program. Modularity, and hence separation of concerns, is achieved by encapsulating information inside a section of code that has a well defined interface. 
+ 
+
+![alt text](http://appverse.github.com/appverse-web/images/Conceptual View.png "Conceptual View")
+ 
+* Presentation tier is responsible of presentation logic, that is render the data provided by the middle tier into presentation specifics and react to the user interaction that might need calling to middle tier to feed more data
+
+* Middle tier is responsible for business logic, authentication, authorization and security. Receives calls from the presentation tier and delegates into the integration tier to retrieve and save data, transforms these data following the application business rules and performs some services as authentication, authorization and security
+
+* Integration tier is responsible for data storage and data retrieval specifics.
