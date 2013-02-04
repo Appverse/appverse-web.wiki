@@ -17,7 +17,7 @@ Appverse Web is build using a multitier architecture pattern, either using a thr
 
 ##Tiers, Concerns and Flavours
 
-Every tier is responsible of certain concerns
+Every tier is responsible of certain concerns or responsabilities. The way as the tier resolve it's concerns is the flavour of the tier, Presentation and Integration Tiers could have many flavours, Business Tier could have only a flavour so can be counsidered unflavoured.
 
 ###Separation of Concerns
 
