@@ -71,7 +71,7 @@ Integration Layer is responsible of isolate the Business Layer and the rest of t
 If the flavour of Integration Tier is changed or a new flavour is added to it only the Integration Layer of the Middle Tier is affected.
 
 #####Integration Layer ‘Flavours’
-Middle Tier can use multiple types or ‘flavours’ of Integration Layer, or even a set of them, depending of the Integration Tier types.
+Middle Tier can use multiple types or ‘flavours’ of Integration Layer, or even a set of them, depending of the Integration Tier flavours.
 
 ######JPA
 If the Middle Tier will use a Relational Database Management System at Integration Tier, a JPA Flavored Integration Layer is recommended. 
