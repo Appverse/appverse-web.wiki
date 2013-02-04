@@ -31,3 +31,19 @@ Every tier is responsible of certain concerns
 * Middle tier is responsible for business logic, authentication, authorization and security. Receives calls from the presentation tier and delegates into the integration tier to retrieve and save data, transforms these data following the application business rules and performs some services as authentication, authorization and security
 
 * Integration tier is responsible for data storage and data retrieval specifics.
+
+
+##Technological View
+
+In order to provide its responsibilities, middle tier is layered and some technologies are used.
+Middle tier use three layers, presentation layer, business layer and integration layer
+Tiers and Layers 
+
+###Tiers and Layers
+
+> Logical layers are merely a way of organizing your code. Typical layers include Presentation, Business and Integration. When we’re talking about layers, we’re only talking about logical organization of code. In no way is it implied that these layers might run on different computers or in different processes on a single computer or even in a single process on a single computer. All we are doing is discussing a way of organizing a code into a set of layers defined by specific function.
+
+>Physical tiers however, are only about where the code runs. Specifically, tiers are places where layers are deployed and where layers run. In other words, tiers are the physical deployment of layers
+ 
+
+![alt text](http://appverse.github.com/appverse-web/images/Technological View.png "Technological View")
