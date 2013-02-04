@@ -46,14 +46,13 @@ Middle Tier use three layers, Presentation Layer, Business layer and Integration
 
 ![alt text](http://appverse.github.com/appverse-web/images/Technological View.png "Technological View")
 
-
 ####Presentation Layer
 Presentation Layer is responsible of isolate the Business Layer and the rest of the Middle Tier of the specifics of the connection between the Middle Tier and the Presentation Tier.
 
-If the Presentation Tier changes or a new Presentation Tier is added to the system only the Presentation Layer of the Middle Tier is affected.
+If the flavour of Presentation Tier is changed or a new flavour is added to it only the Presentation Layer of the Middle Tier is affected.
 
 #####Presentation Layer ‘Flavours’
-Middle Tier can use multiple types or ‘flavours’ of Presentation Layer, or even a set of them, depending of the Presentation Tier types.
+Middle Tier can use multiple types or ‘flavours’ of Presentation Layer, or even a set of them, depending of the Presentation Tier flavours.
 
 ######GWT
 If the Middle Tier will be exposed to a Web Browser at Presentation Tier, a GWT Flavored Presentation Layer is recommended. 
@@ -69,7 +68,7 @@ If the Middle Tier will be exposed to a Smartphone or Tablet Application at Pres
 ####Integration Layer
 Integration Layer is responsible of isolate the Business Layer and the rest of the Middle Tier of the specifics of the connection between the Middle Tier and the Integration Tier.
 
-If the Integration Tier changes or a new Integration Tier is added to the system only the Integration Layer of the Middle Tier is affected.
+If the flavour of Integration Tier is changed or a new flavour is added to it only the Integration Layer of the Middle Tier is affected.
 
 #####Integration Layer ‘Flavours’
 Middle Tier can use multiple types or ‘flavours’ of Integration Layer, or even a set of them, depending of the Integration Tier types.
@@ -82,4 +81,3 @@ If the Middle Tier will use a Relational Database Management System at Integrati
 
 ######Web Services
 If the Middle Tier will use another Enterprise Application at Integration Tier, a Web Services Flavored Presentation is recommended. 
-
