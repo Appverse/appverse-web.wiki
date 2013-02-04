@@ -69,7 +69,8 @@ If the Middle Tier will be exposed to a Smartphone or Tablet Application at Pres
 ####Business Layer
 
 ####Integration Layer
-Presentation Layer is responsible of isolate the Business Layer and the rest of the Middle Tier of the specifics of the connection between the Middle Tier and the Integration Tier.
+Integration Layer is responsible of isolate the Business Layer and the rest of the Middle Tier of the specifics of the connection between the Middle Tier and the Integration Tier.
+
 If the Integration Tier changes or a new Integration Tier is added to the system only the Integration Layer of the Middle Tier is affected.
 
 #####Integration Layer ‘Flavours’
