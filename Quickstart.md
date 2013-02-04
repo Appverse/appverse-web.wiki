@@ -51,7 +51,7 @@ Presentation Layer is responsible of isolate the Business Layer and the rest of 
 
 If the flavour of Presentation Tier is changed or a new flavour is added to it only the Presentation Layer of the Middle Tier is affected.
 
-#####Presentation Layer Flavours
+#####Presentation Layer Current Flavours
 Middle Tier can use multiple types or flavours of Presentation Layer, or even a set of them, depending of the Presentation Tier flavours.
 
 ######GWT
@@ -76,7 +76,7 @@ Integration Layer is responsible of isolate the Business Layer and the rest of t
 
 If the flavour of Integration Tier is changed or a new flavour is added to it only the Integration Layer of the Middle Tier is affected.
 
-#####Integration Layer Flavours
+#####Integration Layer Current Flavours
 Middle Tier can use multiple flavours of Integration Layer, or even a set of them, depending of the Integration Tier flavours.
 
 ######JPA
